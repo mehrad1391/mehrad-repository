@@ -1,0 +1,3 @@
+/config/__pycache__/*.pyc
+/home/__pycache__/*.pyc
+venv
