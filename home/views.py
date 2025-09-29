@@ -61,7 +61,7 @@ class ProductListAPIView(generics.ListAPIView):
     search_fields = ['name']
     ordering_fields = ['price', 'stock']
     
-class OrderDeleteAPIView(generics.DestroyAPIView):
+class OrderDeleteAPIView(generics.DestroyAPIView, generics.ListAPIView):
     queryset = Order.objects.all()
     serializer_class = OrderSerializer
 
